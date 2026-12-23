@@ -147,3 +147,7 @@ footer ul{columns:2;font-size:.75rem;padding-left:1rem}
 .close{position:absolute;right:.8rem;top:.6rem;border:0;background:none;font-size:1.8rem;color:var(--muted);cursor:pointer}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.week{opacity:1;transform:none}}
+.cal{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem .6rem;margin-top:.2rem;padding-top:.6rem;border-top:1px solid #f0e6d6}
+.cal-btn{font-size:.85rem;font-weight:600;text-decoration:none;color:#fff;background:linear-gradient(180deg,#c9a24a,#a8822f);border-radius:999px;padding:.4rem .85rem}
+.cal-btn:hover{filter:brightness(1.08)}
+.cal-when{font-size:.78rem;color:var(--muted);margin-left:auto}

@@ -71,11 +71,20 @@
           <p class="blurb">${esc(o.blurb)}</p>
           ${dine}
           ${links ? `<div class="chips">${links}</div>` : ""}
+          ${calRow(o)}
           <div class="spacer"></div>
           <button class="pick" type="button">❤️ This one!</button>
           <textarea class="note-in" rows="2" placeholder="Any wishes for this date? (optional)"></textarea>
         </div>
       </article>`;
+  }
+
+  function calRow(o) {
+    const c = (window.CAL || {})[o.id]; if (!c) return "";
+    return `<div class="cal">
+        <a class="cal-btn" href="cal/${o.id}.ics" title="Add to calendar">📅 Add to calendar</a>
+        <span class="cal-when">${esc(c.when)}</span>
+      </div>`;
   }
 
   // ---------- picks ----------
