@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The 12 Dates of Christmas</title>
+<meta name="description" content="Twelve weeks, twelve dates, a little magic every week.">
+<meta property="og:title" content="The 12 Dates of Christmas 🎄">
+<meta property="og:description" content="Twelve weeks, twelve dates, a little magic every week.">
+<meta property="og:image" content="img/w1a.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<!-- Envelope intro -->
+<div id="intro" role="dialog" aria-label="A gift for you">
+  <div class="envelope" id="envelope" tabindex="0" role="button" aria-label="Open your gift">
+    <div class="env-back"></div>
+    <div class="letter">
+      <p class="script">For <span class="to-name"></span></p>
+      <p>Twelve weeks.<br>Twelve dates.<br>All of them with you.</p>
+    </div>
+    <div class="env-front"></div>
+    <div class="env-flap"></div>
+    <div class="seal">❤</div>
+  </div>
+  <p class="tap">tap to open</p>
+</div>
+
+<header class="hero">
+  <p class="script hero-to">A gift for <span class="to-name"></span></p>
+  <h1><span class="num">The 12</span> Dates of Christmas</h1>
+  <p class="sub">One date night every week, from Christmas until spring.<br>Each week has three little adventures. You choose the one that makes your heart sing.</p>
+  <div class="how">
+    <div><span>🎁</span>Browse each week</div>
+    <div><span>❤️</span>Tap “This one!” on your favorite</div>
+    <div><span>💌</span>Send your picks to <span class="from-name"></span></div>
+  </div>
+  <a class="btn gold" href="#week-1" id="startBtn">Begin the first week ↓</a>
+</header>
+
+<nav class="ornaments" id="nav" aria-label="Weeks"></nav>
+
+<main id="weeks"></main>
+
+<section class="finale">
+  <p class="script">…and a lifetime of dates after that.</p>
+  <p>Love, <span class="from-name"></span></p>
+</section>
+
+<footer>
+  <p>Dates, times and prices come from public listings and may change, so we'll double-check before booking.</p>
+  <details>
+    <summary>Photo credits</summary>
+    <ul id="credits"></ul>
+    <p class="small">Photos via Wikimedia Commons, cropped and resized. Licenses as linked.</p>
+  </details>
+</footer>
+
+<button id="sendFab" class="fab" aria-live="polite">💌 <span id="fabText">Send my picks</span></button>
+
+<div id="sheet" class="sheet" hidden>
+  <div class="sheet-card" role="dialog" aria-label="Your picks">
+    <button class="close" id="sheetClose" aria-label="Close">×</button>
+    <h2>Your picks</h2>
+    <ol id="pickList"></ol>
+    <label for="loveNote" class="small">A note for <span class="from-name"></span> (optional)</label>
+    <textarea id="loveNote" rows="3" placeholder="Can't wait for week 7!"></textarea>
+    <a id="mailBtn" class="btn gold" href="#">Send to <span class="from-name"></span> 💌</a>
+    <button id="copyBtn" class="btn ghost" type="button">Copy as text instead</button>
+    <p class="small">Opens your email app with everything filled in. Just hit send.</p>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="credits.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
