@@ -7,7 +7,7 @@ window.SITE = {
 };
 
 const R = {
-  luna:    { name: "Luna Mexican Kitchen", note: "Michelin Bib Gourmand · The Alameda", menu: "https://www.lunamexicankitchen.com/menus/", book: "https://www.lunamexicankitchen.com/reservations/" },
+  strata:  { name: "Strāta", note: "New chef-driven tasting menu across from City Hall (chef trained at Atelier Crenn & Manresa)", menu: "https://www.stratasj.com/", book: "https://www.opentable.com/r/strata-reservations-san-jose?restref=1498684" },
   petiscos:{ name: "Petiscos", note: "Portuguese small plates · Michelin Bib Gourmand · downtown", menu: "https://petiscosadega.com/menu.html", book: "https://www.exploretock.com/petiscos-san-jose" },
   fondue:  { name: "La Fondue", note: "Candlelit fondue on Big Basin Way, Saratoga", menu: "https://www.lafondue.com/menu/", book: "https://www.lafondue.com/reservations/" },
   ock:     { name: "Orchard City Kitchen", note: "Shareable small plates in downtown Campbell", menu: "https://www.orchardcitykitchen.com/menus/" },
@@ -38,8 +38,8 @@ window.WEEKS = [
  { n: 1, start: "2026-12-26", end: "2027-01-01", theme: "Twinkle Lights", gift: "a park full of twinkling trees",
    options: [
     { id: "w1a", title: "Christmas in the Park", where: "Plaza de César Chávez, downtown San José", when: "Any evening · open noon–11 PM through Jan 3", cost: "Free",
-      blurb: "Wander hundreds of decorated trees, hot cocoa in hand, then cozy up for dinner at a Bib Gourmand favorite.",
-      dine: R.luna, links: [["Event info", "https://christmasinthepark.com/events/downtown-park/"]] },
+      blurb: "Wander hundreds of decorated trees with hot cocoa in hand, then a seasonal tasting menu at downtown's newest chef-driven restaurant.",
+      dine: R.strata, links: [["Event info", "https://christmasinthepark.com/events/downtown-park/"]] },
     { id: "w1b", title: "The Nutcracker", where: "California Theatre, San José", when: "Sat Dec 26 · 2 PM or 7 PM", cost: "From ~$47 each",
       blurb: "Sugar plums and snowflakes in a gilded 1927 movie palace, after dinner among antique player pianos.",
       dine: R.orchestria, links: [["Holiday events", "https://www.sanjose.org/holiday"]] },
