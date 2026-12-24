@@ -60,10 +60,10 @@ window.CREDITS = {
   "p": "https://commons.wikimedia.org/wiki/File:Working_on_pottery_wheel.JPG"
  },
  "w4b": {
-  "a": "Frecklefoot",
-  "l": "CC BY-SA 3.0",
-  "lu": "http://creativecommons.org/licenses/by-sa/3.0/",
-  "p": "https://commons.wikimedia.org/wiki/File:VillaMontalvoMansion.jpg"
+  "a": "Rhododendrites",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "p": "https://commons.wikimedia.org/wiki/File:Elephant_seals_at_Ano_Nuevo_(91533).jpg"
  },
  "w4c": {
   "a": "The wub",
@@ -90,10 +90,10 @@ window.CREDITS = {
   "p": "https://commons.wikimedia.org/wiki/File:Shure_mikrofon_55S.jpg"
  },
  "w6a": {
-  "a": "Ed and Eddie from Palo Alto, USA",
-  "l": "CC BY-SA 2.0",
-  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
-  "p": "https://commons.wikimedia.org/wiki/File:SFOperaHouse2_(8189967420).jpg"
+  "a": "Tfinc",
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+  "p": "https://commons.wikimedia.org/wiki/File:SF_Jazz_Center_2013-05-06_20-22.jpg"
  },
  "w6b": {
   "a": "bgvjpe",
@@ -108,22 +108,22 @@ window.CREDITS = {
   "p": "https://commons.wikimedia.org/wiki/File:(Pasta)_by_David_Adam_Kess_(pic.2).jpg"
  },
  "w7a": {
-  "a": "Rhododendrites",
+  "a": "Tetiana Stepanets",
   "l": "CC BY-SA 4.0",
   "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-  "p": "https://commons.wikimedia.org/wiki/File:Elephant_seals_at_Ano_Nuevo_(91533).jpg"
+  "p": "https://commons.wikimedia.org/wiki/File:Calm_blue_bay_with_a_green_headland_and_houses,_Carmel,_California,_USA_(DSC08676).jpg"
  },
  "w7b": {
-  "a": "JaGa",
-  "l": "CC BY-SA 3.0",
-  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
-  "p": "https://commons.wikimedia.org/wiki/File:San_Jose_Center_for_Performing_Arts.jpg"
+  "a": "Schellack at English Wikipedia",
+  "l": "Public domain",
+  "lu": "",
+  "p": "https://commons.wikimedia.org/wiki/File:Rokusan-tei_first_course.JPG"
  },
  "w7c": {
-  "a": "Tfinc",
-  "l": "CC BY-SA 3.0",
-  "lu": "https://creativecommons.org/licenses/by-sa/3.0",
-  "p": "https://commons.wikimedia.org/wiki/File:SF_Jazz_Center_2013-05-06_20-22.jpg"
+  "a": "Ed and Eddie from Palo Alto, USA",
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "p": "https://commons.wikimedia.org/wiki/File:SFOperaHouse2_(8189967420).jpg"
  },
  "w8a": {
   "a": "PattayaPatrol",
@@ -198,10 +198,10 @@ window.CREDITS = {
   "p": "https://commons.wikimedia.org/wiki/File:SAP_Center_(16609288898).jpg"
  },
  "w12a": {
-  "a": "Schellack at English Wikipedia",
-  "l": "Public domain",
-  "lu": "",
-  "p": "https://commons.wikimedia.org/wiki/File:Rokusan-tei_first_course.JPG"
+  "a": "LIttleGreekFreshGrill",
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "p": "https://commons.wikimedia.org/wiki/File:Grk2020.jpg"
  },
  "w12b": {
   "a": "PattayaPatrol",

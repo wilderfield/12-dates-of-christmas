@@ -24,9 +24,9 @@ BEGIN:VEVENT
 UID:w12a-12dates@wilderfield.github.io
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=America/Los_Angeles:20270313T190000
-DTEND;TZID=America/Los_Angeles:20270313T223000
-SUMMARY:💝 Date night: Vicinity Tasting Menu
-LOCATION:Vicinity\, 368 Village Ln\, Los Gatos\, CA
+DTEND;TZID=America/Los_Angeles:20270313T213000
+SUMMARY:💝 Date night: Dio Deka
+LOCATION:Dio Deka\, 210 E Main St\, Los Gatos\, CA
 DESCRIPTION:12 Dates of Christmas\, week 12 ❤️\nTime is a placeholder
  \, final plan to come.\nhttps://wilderfield.github.io/12-dates-of-christ
  mas/#week-12

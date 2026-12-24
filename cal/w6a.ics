@@ -23,12 +23,13 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:w6a-12dates@wilderfield.github.io
 DTSTAMP:20261224T000000Z
-DTSTART;TZID=America/Los_Angeles:20270130T200000
-DTEND;TZID=America/Los_Angeles:20270130T230000
-SUMMARY:💝 Date night: SF Ballet: The Sleeping Beauty
-LOCATION:War Memorial Opera House\, 301 Van Ness Ave\, San Francisco\, CA
-DESCRIPTION:12 Dates of Christmas\, week 6 ❤️\nhttps://wilderfield.gi
- thub.io/12-dates-of-christmas/#week-6
+DTSTART;TZID=America/Los_Angeles:20270205T193000
+DTEND;TZID=America/Los_Angeles:20270205T213000
+SUMMARY:💝 Date night: Cécile McLorin Salvant at SFJAZZ
+LOCATION:SFJAZZ Center\, 201 Franklin St\, San Francisco\, CA
+DESCRIPTION:12 Dates of Christmas\, week 6 ❤️\nTime is a placeholder\
+ , final plan to come.\nhttps://wilderfield.github.io/12-dates-of-christm
+ as/#week-6
 URL:https://wilderfield.github.io/12-dates-of-christmas/#week-6
 BEGIN:VALARM
 ACTION:DISPLAY

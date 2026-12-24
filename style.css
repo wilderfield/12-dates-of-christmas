@@ -151,3 +151,15 @@ footer ul{columns:2;font-size:.75rem;padding-left:1rem}
 .cal-btn{font-size:.85rem;font-weight:600;text-decoration:none;color:#fff;background:linear-gradient(180deg,#c9a24a,#a8822f);border-radius:999px;padding:.4rem .85rem}
 .cal-btn:hover{filter:brightness(1.08)}
 .cal-when{font-size:.78rem;color:var(--muted);margin-left:auto}
+.bday{position:relative}
+.bday::before{content:"";position:absolute;inset:2.5rem -1.25rem 0;z-index:-1;border-radius:28px;
+  background:radial-gradient(circle at 10% 20%,rgba(217,180,90,.25) 0 3px,transparent 4px) 0 0/38px 38px,
+             radial-gradient(circle at 60% 70%,rgba(179,38,58,.18) 0 3px,transparent 4px) 0 0/52px 52px,
+             radial-gradient(circle at 30% 80%,rgba(21,90,67,.18) 0 2px,transparent 3px) 0 0/30px 30px,
+             linear-gradient(180deg,#fff7e6,#fdf0f1)}
+.bday-banner{display:inline-block;margin:1rem auto 0;padding:.55rem 1.2rem;border-radius:999px;font-weight:600;color:#4a3410;
+  background:linear-gradient(90deg,var(--gold2),var(--gold),var(--gold2));background-size:200% 100%;animation:shine 4s linear infinite;
+  box-shadow:0 6px 18px rgba(217,180,90,.4)}
+@keyframes shine{to{background-position:-200% 0}}
+.bday .week-head h2{font-size:clamp(2.4rem,6vw,3.6rem)}
+.orn-bday::after{content:"🎂"!important;position:absolute;right:-6px;top:-10px;font-size:.85rem;background:none!important;box-shadow:none!important}

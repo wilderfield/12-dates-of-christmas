@@ -23,12 +23,13 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:w4b-12dates@wilderfield.github.io
 DTSTAMP:20261224T000000Z
-DTSTART;TZID=America/Los_Angeles:20270121T193000
-DTEND;TZID=America/Los_Angeles:20270121T213000
-SUMMARY:💝 Date night: Five for Fighting + String Quartet
-LOCATION:Montalvo Arts Center\, 15400 Montalvo Rd\, Saratoga\, CA
-DESCRIPTION:12 Dates of Christmas\, week 4 ❤️\nhttps://wilderfield.gi
- thub.io/12-dates-of-christmas/#week-4
+DTSTART;TZID=America/Los_Angeles:20270116T090000
+DTEND;TZID=America/Los_Angeles:20270116T150000
+SUMMARY:💝 Date night: Elephant Seal Walk at Año Nuevo
+LOCATION:Año Nuevo State Park\, 1 New Years Creek Rd\, Pescadero\, CA
+DESCRIPTION:12 Dates of Christmas\, week 4 ❤️\nTime is a placeholder\
+ , final plan to come.\nhttps://wilderfield.github.io/12-dates-of-christm
+ as/#week-4
 URL:https://wilderfield.github.io/12-dates-of-christmas/#week-4
 BEGIN:VALARM
 ACTION:DISPLAY

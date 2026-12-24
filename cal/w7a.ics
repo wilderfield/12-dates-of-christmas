@@ -23,10 +23,11 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:w7a-12dates@wilderfield.github.io
 DTSTAMP:20261224T000000Z
-DTSTART;TZID=America/Los_Angeles:20270206T090000
-DTEND;TZID=America/Los_Angeles:20270206T150000
-SUMMARY:💝 Date night: Elephant Seal Walk at Año Nuevo
-LOCATION:Año Nuevo State Park\, 1 New Years Creek Rd\, Pescadero\, CA
+DTSTART;TZID=America/Los_Angeles:20270211T170000
+DTEND;TZID=America/Los_Angeles:20270211T213000
+SUMMARY:🎂 Birthday date: Birthday Escape to Carmel-by-the-Sea
+LOCATION:Aubergine at L'Auberge Carmel\, Monte Verde St & 7th Ave\, Carme
+ l-by-the-Sea\, CA
 DESCRIPTION:12 Dates of Christmas\, week 7 ❤️\nTime is a placeholder\
  , final plan to come.\nhttps://wilderfield.github.io/12-dates-of-christm
  as/#week-7

@@ -24,17 +24,18 @@
   const nav = $("#nav"), main = $("#weeks");
   WEEKS.forEach(w => {
     const b = document.createElement("button");
-    b.className = "orn"; b.textContent = w.n; b.dataset.n = w.n;
+    b.className = "orn" + (w.birthday ? " orn-bday" : ""); b.textContent = w.n; b.dataset.n = w.n;
     b.setAttribute("aria-label", `Week ${w.n}: ${w.theme}`);
     b.onclick = () => document.getElementById(`week-${w.n}`).scrollIntoView({ behavior: "smooth" });
     nav.appendChild(b);
 
     const sec = document.createElement("section");
-    sec.className = "week"; sec.id = `week-${w.n}`; sec.dataset.n = w.n;
+    sec.className = "week" + (w.birthday ? " bday" : ""); sec.id = `week-${w.n}`; sec.dataset.n = w.n;
     const isNow = current && current.n === w.n;
     sec.innerHTML = `
       <div class="week-head">
         <span class="week-tag ${isNow ? "now" : ""}">${isNow ? "✨ This week ✨" : `Week ${w.n}`}</span>
+        ${w.birthday ? `<div class="bday-banner">🎂 Your birthday · ${d(w.birthday).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" })} 🎉</div>` : ""}
         <p class="verse">On the ${ORD[w.n]} week of Christmas, my true love gave to me… ${esc(w.gift)}</p>
         <h2>${esc(w.theme)}</h2>
         <div class="dates">${fmt(w.start, w.end)}</div>

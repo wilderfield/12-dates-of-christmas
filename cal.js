@@ -30,7 +30,7 @@ window.CAL = {
   "when": "Sat Jan 16, 5 PM (time TBD)"
  },
  "w4b": {
-  "when": "Thu Jan 21, 7:30 PM"
+  "when": "Sat Jan 16, 9 AM (time TBD)"
  },
  "w4c": {
   "when": "Sat Jan 16, 9 AM"
@@ -45,7 +45,7 @@ window.CAL = {
   "when": "Sat Jan 23, 7 PM (time TBD)"
  },
  "w6a": {
-  "when": "Sat Jan 30, 8 PM"
+  "when": "Fri Feb 5, 7:30 PM (time TBD)"
  },
  "w6b": {
   "when": "Sat Jan 30, 8 PM (time TBD)"
@@ -54,13 +54,13 @@ window.CAL = {
   "when": "Sat Jan 30, 6 PM (time TBD)"
  },
  "w7a": {
-  "when": "Sat Feb 6, 9 AM (time TBD)"
+  "when": "Thu Feb 11, 5 PM (time TBD)"
  },
  "w7b": {
-  "when": "Sat Feb 6, 7:30 PM"
+  "when": "Thu Feb 11, 7 PM (time TBD)"
  },
  "w7c": {
-  "when": "Sat Feb 6, 7:30 PM (time TBD)"
+  "when": "Sat Feb 6, 8 PM"
  },
  "w8a": {
   "when": "Sat Feb 13, 7 PM"
