@@ -81,6 +81,7 @@ main{max-width:1180px;margin:0 auto;padding:1rem 1.25rem 4rem}
 .week-head h2{font-family:"Playfair Display",serif;font-size:clamp(2rem,5vw,3rem);margin:.1rem 0;color:var(--red)}
 .dates{color:var(--muted);font-size:.95rem}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.cards.four{grid-template-columns:repeat(2,1fr)}
 @media (max-width:900px){.cards{grid-template-columns:1fr 1fr}}
 @media (max-width:620px){.cards{grid-template-columns:1fr}}
 .card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:0 8px 24px rgba(60,30,20,.10);display:flex;flex-direction:column;position:relative;

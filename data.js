@@ -16,6 +16,7 @@ const R = {
   duarte:  { name: "Duarte's Tavern", note: "Pescadero institution: artichoke soup & olallieberry pie", menu: "https://www.duartestavern.com/" },
   papillon:{ name: "Le Papillon", note: "Classic French, white tablecloths", menu: "https://www.lepapillon.com/4-course-dinner", book: "https://www.opentable.com/r/le-papillon" },
   laili:   { name: "Laili", note: "Beloved Afghan restaurant in downtown Santa Cruz", menu: "https://www.lailirestaurant.com/" },
+  crows:   { name: "Crow's Nest", note: "Harbor-side seafood, right by the dock", menu: "https://crowsnest-santacruz.com/santa-cruz-the-crows-nest-menus-dining-room-downstairs" },
   fish:    { name: "Monterey's Fish House", note: "Local favorite for fresh seafood", menu: "https://montereyfishhouse.com/" },
   grand:   { name: "The GrandView", note: "Steakhouse on Mt. Hamilton Rd with the whole valley below", menu: "https://grandviewsanjose.com/" },
   vicinity:{ name: "Vicinity", note: "16 seats · 13-course tasting · Michelin Guide", menu: "https://vicinitycalifornia.com/services", book: "https://www.exploretock.com/vicinity-los-gatos" },
@@ -154,6 +155,9 @@ window.WEEKS = [
     { id: "w10c", title: "Whale Watching in Monterey", where: "Monterey Bay", when: "Any weekend morning", cost: "~$85 each",
       blurb: "Gray whale mothers and calves heading north, plus dolphins. Then chowder and a stroll on Cannery Row.",
       dine: R.fish, links: [["Tours", "https://www.montereybaywhalewatch.com/whale-watching/whale-watch-tour/"]] },
+    { id: "w10d", title: "Sunset Sail on the Chardonnay", where: "Santa Cruz Harbor", when: "Sun Feb 28 · ~4:30 PM (sunset ~6 PM)", cost: "From ~$45 each",
+      blurb: "Two hours on a 70-foot yacht as the sun sinks into Monterey Bay. Two glasses of wine each, a snack box ordered with the tickets, maybe a sea lion or a whale. Wear sneakers and bring a warm jacket.",
+      dine: R.crows, links: [["Sunset Sail", "https://chardonnay.com/public-sails/sunset-sail/"]] },
  ]},
  { n: 11, start: "2027-03-06", end: "2027-03-12", theme: "On Top of the World", gift: "a sunset over the whole valley",
    options: [

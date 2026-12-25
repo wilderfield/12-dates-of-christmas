@@ -179,6 +179,12 @@ window.CREDITS = {
   "lu": "https://creativecommons.org/licenses/by/3.0",
   "p": "https://commons.wikimedia.org/wiki/File:Ballena_gris_adulta_con_su_ballenato.jpg"
  },
+ "w10d": {
+  "a": "Gregory \"Slobirdr\" Smith",
+  "l": "CC BY-SA 2.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/2.0",
+  "p": "https://commons.wikimedia.org/wiki/File:Morro_Bay,_CA_Sunset_(11811981956).jpg"
+ },
  "w11a": {
   "a": "Thomson200",
   "l": "CC0",

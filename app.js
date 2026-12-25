@@ -40,7 +40,7 @@
         <h2>${esc(w.theme)}</h2>
         <div class="dates">${fmt(w.start, w.end)}</div>
       </div>
-      <div class="cards">${w.options.map((o, i) => card(o, i)).join("")}</div>`;
+      <div class="cards${w.options.length === 4 ? " four" : ""}">${w.options.map((o, i) => card(o, i)).join("")}</div>`;
     main.appendChild(sec);
   });
 
@@ -59,7 +59,7 @@
       <article class="card" data-id="${o.id}">
         <div class="photo">
           <img src="img/${o.id}.jpg" alt="${esc(o.title)}" loading="lazy" width="1200" height="800">
-          <span class="letter-badge">Option ${"ABC"[i]}</span>
+          <span class="letter-badge">Option ${"ABCD"[i]}</span>
           <span class="chosen-badge">❤ Chosen</span>
         </div>
         <div class="body">

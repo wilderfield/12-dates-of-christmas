@@ -89,6 +89,9 @@ window.CAL = {
  "w10c": {
   "when": "Sat Feb 27, 9 AM (time TBD)"
  },
+ "w10d": {
+  "when": "Sun Feb 28, 4 PM (time TBD)"
+ },
  "w11a": {
   "when": "Sat Mar 6, 5:30 PM"
  },
